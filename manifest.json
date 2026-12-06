@@ -1,0 +1,1 @@
+{"name": "Mon Petit Cinéma", "short_name": "Petit Cinéma", "start_url": "./", "display": "standalone", "background_color": "#17152b", "theme_color": "#17152b", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
